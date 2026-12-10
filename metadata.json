@@ -1,0 +1,6 @@
+{
+  "name": "Penilaian Bacaan Al-Qur'an SMK Miftahussalam",
+  "description": "Aplikasi web profesional untuk penilaian kemampuan membaca Al-Qur'an (QS. Al-Baqarah ayat 26) peserta didik SMK Miftahussalam bersama Guru Pengampu Muhamad Wahyudin, S.Pd.I.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
